@@ -1,0 +1,9 @@
+{
+    "name": "@sl/a",
+    "version": "0.0.0",
+    "type": "module",
+    "port": 4000,
+    "scripts": {
+
+    }
+}
